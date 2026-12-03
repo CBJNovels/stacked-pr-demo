@@ -4,6 +4,8 @@ A tiny note-taking CLI that exists for one reason: to show what **GitHub's nativ
 
 `main` contains only this overview. The app itself is built as a four-layer stack of pull requests, where every PR targets the branch beneath it instead of `main`.
 
+> **Open the stack:** https://github.com/CBJNovels/stacked-pr-demo/stack/4
+
 ## The stack
 
 | # | Branch | What it adds |
@@ -17,7 +19,7 @@ Each PR's diff contains only its own layer, so the stack can be reviewed from th
 
 ## Exploring the stack
 
-1. Open the **Pull requests** tab and pick the stack, or open the top PR directly.
+1. Open [stack #4](https://github.com/CBJNovels/stacked-pr-demo/stack/4), or start at the top PR, [#5](https://github.com/CBJNovels/stacked-pr-demo/pull/5).
 2. Use the stack map in the PR view to move between layers.
 3. Check each PR's base branch: it points at the layer below, not at `main`.
 4. Try `gh stack view` and `gh stack checkout` locally.
